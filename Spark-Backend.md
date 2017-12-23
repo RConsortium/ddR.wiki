@@ -45,4 +45,4 @@ We would want spark to manage this as the number of partitions are same number o
 We would like to keep `nparts` to be NULL by default. This would preserve `sparks` internal partitioning system.
 
 ### lapply
-Spark currently support [lapply](http://spark.apache.org/docs/2.0.2/api/R/spark.lapply.html) however this operation is not lazy as we need to support ddrs `combine` operation.
+Spark currently supports [lapply](http://spark.apache.org/docs/2.0.2/api/R/spark.lapply.html) however this operation is not lazy.
