@@ -1,5 +1,3 @@
-
-# Spark Backend
 Based on our discussions we have decided to use `sparklyR` for our spark backend. 
 The following data structures need to be implemented
 
