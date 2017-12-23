@@ -120,3 +120,5 @@ setMethod("mean", signature(x = "Spark.DArray"), function(x) {
 
 - Significant internal rewrite
 - May break some algorithms
+
+Copied and pasted from [here](https://github.com/vertica/ddR/wiki/Design)
