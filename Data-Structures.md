@@ -11,3 +11,5 @@ Each of these objects has an underlying partitioning that will typically represe
 ## Grouping
 
 Somehow there should be a formal notion of (lazy) grouping, especially of `dframe`. The primary verb to generate a grouping is `split`. It could yield special type of `dlist` that represents groups of `dframe` rows.
+
+Copied and pasted from [here](https://github.com/vertica/ddR/wiki/Data-Structures)
