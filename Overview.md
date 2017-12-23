@@ -104,4 +104,5 @@ Related articles
 Related articles appear here based on the labels you select. Click to edit the macro and add or change labels.
 
 Related issues	
+
 Copied and Pasted from [here](https://github.com/vertica/ddR/wiki/List-of-Supported-Operations).
