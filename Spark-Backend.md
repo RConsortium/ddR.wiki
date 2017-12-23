@@ -20,7 +20,7 @@ Basic functionalities like `rbind`, `cbind` could be achieved by using `sdf_bind
 Summary operations like `colSums`, `colMeans`, `rowSums`, `sum`, `mean` can be implemented by checking if the columns are numeric.
 
 ### dlist and darray
-Currently `rdd` support is not available in `sparklyr`. This would mean to access `org.apache.spark.api.r.RRDD` class by invoking java objects in `sparklyr`. Initial implementation of this can be found [here](https://github.com/clarkfitzg/rddlist). 
+Currently `rdd` support is not available in `sparklyr`. This would mean to access `org.apache.spark.api.r.RRDD` class by invoking java objects in `sparklyr`. Initial implementation of this can be found [here](https://github.com/clarkfitzg/rddlist). `darray` could be potentially built using spark distributed matrix [api](https://spark.apache.org/docs/2.2.0/mllib-data-types.html#distributed-matrix).
 
 ## Functions 
 
