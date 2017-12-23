@@ -5,19 +5,13 @@ The following data structures need to be implemented
 
 Currently `sparklyR` only support `data frames`. We would need to call `spark` primitives from the `apache spark` library by [invoking](https://rdrr.io/cran/sparklyr/man/invoke.html) static api class.
 
-
-
 The following files would be created to implement a `spark` backend
 
-`zzz.R` will be responsible for initialization of the backend with `.onAttach`. 
-
-`driver.R` contains all logic for the driver code with methods like `do_mapply`, `shutdown` etc. 
-
-`object.R` will contains methods like `get_parts`, `do_collect` and `combine`.
-
-`utils.R`  will contain all the utility methods for handling `rdds`.
-
-`ops.R` will contains the implementations for `rbind`, `cbind`etc. 
+- `zzz.R` will be responsible for initialization of the backend with `.onAttach`. 
+- `driver.R` contains all logic for the driver code with methods like `do_mapply`, `shutdown` etc. 
+- `object.R` will contains methods like `get_parts`, `do_collect` and `combine`.
+- `utils.R`  will contain all the utility methods for handling `rdds`.
+- `ops.R` will contains the implementations for `rbind`, `cbind`etc. 
 
 ## Data Structures
 
