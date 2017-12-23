@@ -1,5 +1,3 @@
-(Copied and Pasted)
-
 Outline of the operations we want to support. Click on links for special notes. Currently, we are not including "gets" (`<-`) functions, as those might be difficult for backends to support. Functional operations should be sufficient for now.
 
 # Constructors
@@ -126,3 +124,5 @@ Use `as()` instead of these:
 * as.dlist
 * as.darray
 * as.dframe
+
+Copied and Pasted from [here](https://github.com/vertica/ddR/wiki/List-of-Supported-Operations).
