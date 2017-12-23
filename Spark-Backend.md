@@ -36,12 +36,15 @@ setMethod("do_dmapply",
            combine=c("default","c","rbind","cbind")) 
 ```
 
-### Combine
+## Combine
 For dlist and drray we would like to expose `combine` with all options on spark. However dframe we would only expose the default as the combine option.
 
-### Partitions (nparts)
+## Partitions (nparts)
 Currently the way `ddr` is by assembling chunks into distributed lists, matrices, and dataframes through (key, chunk) pairs. These chunks are list, matrices or dataframes which are stitched back together after data processing. This allows a user to gain fine grained control over the way data is portioned over nodes.
 
 We would want spark to manage this as the number of partitions are same number of blocks as you see in HDFS (for preserving data locality) or number of CPU cores, which done as default. 
 
-We would like to keep `nparts` to be NULL by default. This would preserve `sparks` internal partitioning system. 
+We would like to keep `nparts` to be NULL by default. This would preserve `sparks` internal partitioning system.
+
+### lapply
+Spark currently support [lapply](http://spark.apache.org/docs/2.0.2/api/R/spark.lapply.html) however this operation is not lazy.
