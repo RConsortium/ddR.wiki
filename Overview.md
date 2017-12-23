@@ -1,5 +1,3 @@
-(Copied and Pasted)
-
 Architecture: The APIs below assume the following
 1)      There is one master R process with which the user is interacting
 2)      There are multiple worker R processes on which most of the processing occurs. The workers may reside on different physical machines. As an example scenario, two 12-core servers may have 1 R master and 24 R workers.
@@ -106,3 +104,4 @@ Related articles
 Related articles appear here based on the labels you select. Click to edit the macro and add or change labels.
 
 Related issues	
+Copied and Pasted from [here](https://github.com/vertica/ddR/wiki/List-of-Supported-Operations).
